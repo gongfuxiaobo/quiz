@@ -1,16 +1,19 @@
 {
   "name": "quiz",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:server": "server/venv/bin/uvicorn app:app --reload --port 8000 --app-dir server",
     "build": "vue-tsc -b && vite build",
+    "server": "server/venv/bin/py_compile server/app.py",
     "preview": "vite preview"
   },
   "dependencies": {
     "@ant-design/icons-vue": "^7.0.1",
     "ant-design-vue": "^4.2.6",
+    "axios": "^1.16.1",
     "pinia": "^3.0.4",
     "vue": "^3.5.12",
     "vue-router": "^4.6.4"

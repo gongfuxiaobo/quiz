@@ -1,0 +1,5 @@
+export { default as httpInstance } from '@/apis/request'
+export { GET, POST, PUT, DELETE } from '@/apis/request'
+export type { ApiResponse } from '@/apis/types/types'
+export { default as HttpError } from '@/apis/types/HttpError'
+export { default as BusinessError } from '@/apis/types/BusinessError'

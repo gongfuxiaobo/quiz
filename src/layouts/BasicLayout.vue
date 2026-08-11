@@ -4,6 +4,7 @@ import { FundOutlined, UserOutlined } from '@ant-design/icons-vue'
 
 const router = useRouter()
 
+/** 跳转到首页 */
 function goHome() {
   router.push('/home')
 }
